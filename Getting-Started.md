@@ -16,7 +16,7 @@ https://nuget.org/packages/SemanticXamlPrint
 ### 1. Template
 
 ```xaml
-<Template font="Calibri" FontSize="10" MaxWidth="290" MarginTop="10">
+<Template font="Calibri" FontSize="10" MaxWidth="290" MarginTop="10" Document="A4">
    <!--Other Components Here-->
 </Template>
 ```
